@@ -1,0 +1,17 @@
+
+#1. What is an interpreter?
+
+#An interpreter is a program that reads and executes code one line at a time. 
+#It translates the code into machine instructions while the program is running.
+
+
+#\n2. What role does Node.js play in JavaScript execution?
+#Node.js is a JavaScript runtime environment that allows JavaScript code to run outside a web browser.
+#It uses the V8 JavaScript engine to interpret and execute JavaScript programs.
+
+#1. Does the interpreter continue after the error?
+#Answer: No. The interpreter stops executing the program when it encounters a syntax error.
+
+#2. What message appears?
+#Answer: A SyntaxError message appears, indicating the line where the error occurred 
+# and describing the problem (for example, SyntaxError: Unexpected token or SyntaxError: Unexpected end of input).
